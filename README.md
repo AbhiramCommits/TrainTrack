@@ -173,6 +173,14 @@ Settings are listed in `.env.example`.
 
 ## What I learned
 
-- TODO
-- TODO
-- TODO
+- **It worked on my machine because of a file Git was ignoring.** A broad `.gitignore` rule hid a whole package, so CI failed on code
+  I could run locally. A clean clone would have shown it at once.
+- **More workers help, but not perfectly.** Going from one worker to four raised throughput from 13.9 to 46.4 jobs per second, about
+  3.3 times.
+- **Queue time and run time are different problems.** With one Kubernetes worker, the second run waited 177 seconds and then ran
+  for 105.
+- **Content addressing pays for itself.** Storing identical files once saved a third of the bytes written.
+- **Accepted is not the same as run.** Kubernetes accepted my GPU job in a dry run, but I have never run one on an NVIDIA node, so I
+  label it that way.
+- **Documentation can go stale without anyone noticing.** A script now checks that the results in this README match the result
+  files.
