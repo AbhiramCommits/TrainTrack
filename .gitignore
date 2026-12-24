@@ -17,8 +17,8 @@ coverage.xml
 # Data and artifacts (content is reproducible; manifests are committed via results)
 data/raw/
 data/snapshots/
-artifacts/
-!artifacts/.gitkeep
+/artifacts/*
+!/artifacts/.gitkeep
 *.pt
 *.pth
 checkpoints/
