@@ -9,7 +9,7 @@
     "duration_seconds": 160.578,
     "coverage_percent": 85.81,
     "coverage_scope": "traintrack/ (training entry points, preprocess, and k8s executor excluded)",
-    "command": "-m pytest -q --cov=traintrack --cov-report=json:/Users/abhiramkasireddi/TrainTrack/docs/results/coverage.json --cov-fail-under=80 --junitxml=/Users/abhiramkasireddi/TrainTrack/docs/results/junit.xml"
+    "command": "-m pytest -q --cov=traintrack --cov-report=json:docs/results/coverage.json --cov-fail-under=80 --junitxml=docs/results/junit.xml"
   },
   "frontend": {
     "tests": 21,
