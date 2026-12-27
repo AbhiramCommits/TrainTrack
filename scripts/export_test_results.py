@@ -65,7 +65,7 @@ def run_backend() -> dict[str, Any]:
         **totals,
         "coverage_percent": coverage_percent,
         "coverage_scope": "traintrack/ (training entry points, preprocess, and k8s executor excluded)",
-        "command": " ".join(command[1:]),
+        "command": " ".join(command[1:]).replace(f"{PROJECT_ROOT}/", ""),
     }
 
 
